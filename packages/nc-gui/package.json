@@ -38,7 +38,7 @@
     "splitpanes": "^2.2.1",
     "sql-formatter": "^2.3.3",
     "unique-names-generator": "^4.3.1",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "v-clipboard": "^2.2.3",
     "vee-validate": "^3.3.9",
     "vue-github-buttons": "git+https://github.com/xgenecloud/vue-github-buttons.git",

@@ -83,7 +83,7 @@
     "tcp-port-used": "^1.0.1",
     "unique-names-generator": "^4.5.0",
     "update-notifier": "^4.1.0",
-    "uuid": "^8.3.1",
+    "uuid": "^14.0.0",
     "yargs": "^15.4.1"
   },
   "devDependencies": {

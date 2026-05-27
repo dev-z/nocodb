@@ -4,7 +4,7 @@
   "devDependencies": {
     "cypress": "^7.3.0",
     "jsdoc-to-markdown": "^5.0.3",
-    "lerna": "^3.20.1"
+    "lerna": "^9.0.7"
   },
   "scripts": {
     "cypress:run": "cypress run",
